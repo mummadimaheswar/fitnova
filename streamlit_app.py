@@ -1,0 +1,7 @@
+"""Streamlit entrypoint for the dashboard."""
+
+from dashboard.dashboard import main
+
+
+if __name__ == "__main__":
+    main()

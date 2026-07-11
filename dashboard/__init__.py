@@ -1,0 +1,1 @@
+"""FitNova dashboard package."""
